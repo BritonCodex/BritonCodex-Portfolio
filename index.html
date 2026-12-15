@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Briton Kiptoo (BritonCodex) | Mobile & Web Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&display=swap">
+<meta name="claude:search" content="Developer portfolio for Briton Kiptoo, a Nairobi-based mobile and web developer working with React Native and full-stack JavaScript. Visitors read about services, featured projects, process and FAQs, then contact him by email, WhatsApp or form. Dark, bold-type, motion-light design similar to modern agency and engineer portfolio sites.">
+<style>
+:root{--bg:#f6f5f2;--fg:#111114;--mut:#63636b;--line:#dcdad4;--card:#ffffff;--acc:#c2410c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08080a;--fg:#f2f1ee;--mut:#8d8d96;--line:#22222a;--card:#101014;--acc:#ff6a2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08080a;--fg:#f2f1ee;--mut:#8d8d96;--line:#22222a;--card:#101014;--acc:#ff6a2b;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:16px}
+.logo{font-weight:800;letter-spacing:-.02em}.logo sup{color:var(--acc)}
+.links{display:flex;gap:24px;font-size:14px;color:var(--mut)}.links a:hover{color:var(--fg)}
+.clk{font-size:12px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:99px;border:1px solid var(--fg);font-size:14px;font-weight:600;transition:.2s;cursor:pointer;background:none;color:var(--fg);font-family:inherit}
+.btn.p{background:var(--fg);color:var(--bg)}.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.tg{background:none;border:1px solid var(--line);color:var(--fg);border-radius:99px;width:34px;height:34px;cursor:pointer}
+.hero{padding:clamp(60px,12vw,130px) 0 60px;position:relative}
+.av{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--mut);border:1px solid var(--line);padding:6px 14px;border-radius:99px}
+.av i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+h1{font-size:clamp(44px,9.5vw,128px);line-height:.95;letter-spacing:-.045em;margin:26px 0 22px;font-weight:800}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{max-width:600px;color:var(--mut);font-size:clamp(16px,2vw,19px)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:70px;border-top:1px solid var(--line)}
+.stats div{padding:26px 0;border-right:1px solid var(--line);padding-left:22px}.stats div:first-child{padding-left:0}.stats div:last-child{border:0}
+.stats b{display:block;font-size:clamp(28px,5vw,52px);letter-spacing:-.03em}.stats span{font-size:13px;color:var(--mut)}
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0}
+.mq div{display:inline-block;animation:m 28s linear infinite;font-size:18px;font-weight:600;color:var(--mut)}
+.mq span{color:var(--acc);margin:0 22px}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:clamp(70px,10vw,120px) 0}
+.lab{font-size:13px;color:var(--acc);letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h2{font-size:clamp(34px,6vw,72px);line-height:1;letter-spacing:-.035em;font-weight:800;margin-bottom:30px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.two p{color:var(--mut);margin-bottom:16px;font-size:17px}
+.ph{aspect-ratio:4/5;border-radius:20px;border:1px solid var(--line);background:linear-gradient(145deg,var(--card),var(--line));display:grid;place-items:center;color:var(--mut);font-size:14px;text-align:center;padding:20px}
+.sv{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.sv div{background:var(--bg);padding:34px}.sv small{color:var(--acc);font-weight:700}
+.sv h3{font-size:26px;margin:10px 0;letter-spacing:-.02em}.sv p{color:var(--mut);font-size:15px}
+.sv ul{margin-top:16px;padding-left:18px;color:var(--mut);font-size:14px}
+.pj{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+.pj .ph{aspect-ratio:16/10}
+.pj h3{font-size:clamp(28px,4vw,44px);letter-spacing:-.03em;margin:8px 0}.pj p{color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tags span{font-size:12px;border:1px solid var(--line);padding:4px 12px;border-radius:99px;color:var(--mut)}
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pr div{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:26px}
+.pr b{color:var(--acc)}.pr h3{margin:30px 0 8px}.pr p{font-size:14px;color:var(--mut)}
+.tl{display:flex;flex-wrap:wrap;gap:10px}.tl span{border:1px solid var(--line);padding:10px 18px;border-radius:99px;font-weight:600;font-size:15px;background:var(--card)}
+details{border-top:1px solid var(--line);padding:22px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}details[open] summary::after{content:"−"}
+details p{color:var(--mut);margin-top:12px;max-width:640px}
+form{display:grid;gap:14px}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 16px;color:var(--fg);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+.ct a.big{font-size:clamp(20px,3vw,30px);font-weight:700;display:block;margin:6px 0}
+.ct small{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mut);font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a:hover{color:var(--fg)}
+.rv{opacity:0;transform:translateY(24px);transition:.8s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
+#ld{position:fixed;inset:0;background:var(--bg);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .6s,visibility .6s}
+#ld.h{opacity:0;visibility:hidden}#ld b{font-size:clamp(40px,10vw,110px);letter-spacing:-.05em}#ld span{font-variant-numeric:tabular-nums;color:var(--acc)}
+.ln{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em}.ln>span{display:inline-block;transform:translateY(108%)}
+.go .ln>span{animation:up .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.1s)}
+.ln>span.a{background:linear-gradient(90deg,var(--acc),#ffb347,var(--acc));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.go .ln>span.a{animation:up .9s cubic-bezier(.2,.8,.2,1) forwards,sh 4s linear infinite;animation-delay:calc(var(--i)*.1s),0s}
+@keyframes up{to{transform:none}}@keyframes sh{to{background-position:200% 0}}@keyframes fi{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.av,.lead,.rl,.cta{opacity:0}.go .av,.go .lead,.go .rl,.go .cta{animation:fi .9s both}.go .av{animation-delay:.1s}.go .lead{animation-delay:.7s}.go .rl{animation-delay:.85s}.go .cta{animation-delay:1s}
+.rl{margin-top:22px;font-size:17px;font-weight:600}.rl span.t{color:var(--acc)}.cr{animation:bl 1s steps(1) infinite;color:var(--acc)}@keyframes bl{50%{opacity:0}}
+.hc{display:flex;gap:10px;margin:-6px 0 18px}.hc button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:18px;cursor:pointer;transition:.2s}.hc button:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.hs{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 24px;scrollbar-width:thin;scrollbar-color:var(--acc) var(--line);cursor:grab}.hs.dg2{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.hs .pj.rv{opacity:1;transform:none;flex:0 0 min(86vw,470px);scroll-snap-align:start;grid-template-columns:1fr;gap:20px;padding:16px;border:1px solid var(--line);border-radius:22px;background:var(--card);transition:transform .3s,border-color .3s}.hs .pj:hover{transform:translateY(-6px);border-color:var(--acc)}
+.hs .pj h3{font-size:30px}.hs .nx{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:30px}.hs .nx h3{font-size:34px}
+.dg{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 18px;margin-top:20px}
+.dg details.fd{position:relative;background:var(--card);border:1px solid var(--line);border-radius:4px 20px 20px 20px;padding:0;margin-top:12px}.dg details.fd::before{content:"";position:absolute;top:-13px;left:-1px;width:92px;height:14px;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:9px 9px 0 0}
+.fd summary{padding:24px;align-items:center}.fd summary small{display:block;font-size:13px;font-weight:400;color:var(--mut)}.fd summary b{color:var(--acc);margin-right:10px}
+.fl{padding:0 20px 20px;display:grid;gap:8px}.fl a{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--mut);transition:.2s}.fl a:hover{color:var(--fg);border-color:var(--acc)}.fl a i{font-style:normal;color:var(--acc);font-size:12px}
+h1,h2,.dsp{font-family:Anton,Impact,"Arial Narrow",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:-.005em;line-height:.98}
+h1{font-size:clamp(52px,11vw,150px)}h2{font-size:clamp(40px,7vw,88px)}.dsp{font-size:clamp(46px,7vw,92px)}
+.serif,h1 .a{font-family:"Instrument Serif",Georgia,serif;font-style:italic;text-transform:none;font-weight:400;letter-spacing:-.02em;color:var(--acc)}h1 .a{font-size:1.08em;color:transparent}.ln{padding-bottom:.22em}
+.links,.clk,.lab,.mo{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}.mo{font-size:12px;color:var(--mut)}
+.btn:hover,.hc button:hover{color:var(--on,#fff)}.btn.ac{background:var(--acc);border-color:var(--acc);color:var(--on,#fff)}
+.gw{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;margin-top:90px}.gw p{color:var(--mut);max-width:380px;margin-top:20px}
+.gl{position:relative;width:min(100%,520px);aspect-ratio:1;margin:0 auto;touch-action:pan-y;cursor:grab;border-radius:50%;border:1px solid var(--line);background:radial-gradient(circle,color-mix(in srgb,var(--acc) 24%,transparent),transparent 64%)}
+.gl::after{content:"";position:absolute;inset:0;border:1px solid var(--line);border-radius:50%;transform:rotateX(72deg);pointer-events:none}
+.nd{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:center;gap:6px;will-change:transform;pointer-events:none}
+.nd i{font-style:normal;font-weight:700;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--fg);color:var(--bg);font-size:15px}
+.nd span{font:11px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);opacity:0;transition:opacity .3s}.nd.fr span{opacity:1}
+.gw2{font-family:Anton,Impact,sans-serif;font-size:12.6vw;line-height:.85;white-space:nowrap;overflow:hidden;padding:40px 22px 0;letter-spacing:-.01em;color:var(--fg)}.gw2 span{color:var(--acc)}
+.st{position:fixed;inset:0;z-index:98;background:var(--bg);display:none;overflow-y:auto;padding:calc(env(safe-area-inset-top,0px) + 20px) 22px calc(env(safe-area-inset-bottom,0px) + 30px)}.st.o{display:block}
+.sh{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto 20px}.sg{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;min-height:70vh}
+.bg2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 30px}.bo{text-align:left;border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--card);color:var(--fg);cursor:pointer;font:inherit}.bo[aria-pressed=true]{border-color:var(--acc)}.bo small{color:var(--mut)}
+.pv{height:78px;border-radius:10px;margin-bottom:10px;padding:16px}.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:14px 0 30px}.sw button{aspect-ratio:1;border-radius:50%;border:2px solid var(--bg);cursor:pointer;outline-offset:3px}.sw button[aria-pressed=true]{outline:2px solid var(--fg)}
+.hero>:not(.hg){position:relative;z-index:1}.mq{position:relative;z-index:2;background:var(--bg)}
+.hg{position:absolute;right:-6%;bottom:-3%;width:min(56vw,580px);aspect-ratio:1;z-index:0}.hg canvas{width:100%;height:100%;display:block}
+.chip{position:absolute;display:inline-flex;gap:6px;align-items:center;font-size:13px;padding:9px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.chip.ig{left:10%;top:0;z-index:2}.chip.pn{left:50%;top:50%;border-color:var(--acc);transform:translate(-50%,-165%);pointer-events:none;transition:opacity .3s}.tap{position:absolute;left:10%;top:-9%}
+.ct small{font:11px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;display:block;margin-top:16px}.ct a.big{font-weight:500}
+.bt{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.ri{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid var(--line);margin-top:30px;padding-top:6px}.ri b{font-weight:500;font-size:17px;display:block;margin-top:4px}
+.cf{border:1px solid var(--line);background:var(--card);border-radius:28px;padding:clamp(22px,4vw,40px)}.r2{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.cf label{display:block;font:11px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:26px}
+.cf input,.cf textarea,.cf select{display:block;width:100%;margin-top:6px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0;font:16px Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--fg)}
+.cf select option{background:var(--card);color:var(--fg)}.cf input:focus,.cf textarea:focus,.cf select:focus{outline:0;border-bottom-color:var(--acc)}.cf textarea{resize:vertical}
+.bf{display:flex;justify-content:space-between;align-items:center;gap:14px;border:1px solid var(--line);border-radius:18px;padding:18px 20px}.bf small{display:block;color:var(--mut);font-size:13px;margin-top:2px}.bf .btn{padding:8px 16px;font-size:12px}
+.bp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}.bp.o{grid-template-rows:1fr}.bp>div{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .45s}.bp.o>div{visibility:visible}.bpi{padding-top:22px}
+.cf-ft{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px}.cf-ft small{color:var(--mut);font-size:13px}
+details:not(.fd) summary::after{display:inline-block;transition:transform .4s cubic-bezier(.2,.7,.2,1)}details:not(.fd)[open] summary::after{content:"+";transform:rotate(135deg)}details:not(.fd).cl[open] summary::after{transform:none}
+details:not(.fd) summary{transition:color .2s}details:not(.fd) summary:hover{color:var(--acc)}
+main>section{position:sticky;z-index:3;background:var(--bg);border-radius:30px 30px 0 0;border-top:1px solid var(--line);box-shadow:0 -26px 60px rgba(0,0,0,.2)}
+@media(prefers-reduced-motion:reduce){main>section{position:relative}}
+@media(max-width:820px){.links,.clk{display:none}.two,.pj,.sv,.dg,.gw,.sg,.r2{grid-template-columns:1fr}.pr{grid-template-columns:1fr 1fr}.hg{width:96vw;right:-38%;opacity:.45}.chip,.tap{display:none}}
+@media(prefers-reduced-motion:reduce){.ln>span,.av,.lead,.rl,.cta{transform:none;opacity:1;animation:none!important}.cr{animation:none}}
+@media(max-width:480px){.pr{grid-template-columns:1fr}.stats div{padding-left:12px}}
+@media(prefers-reduced-motion:reduce){.mq div{animation:none}.rv{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="ld"><b>BRITONCODEX</b><span id="ct">000</span></div>
+<header><div class="w nav">
+<a class="logo" href="#top">BritonCodex<sup>®</sup></a>
+<nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#docs">Docs</a><a href="#contact">Contact</a></nav>
+<span class="clk">Nairobi <span id="clk">--:--</span> EAT</span>
+<div style="display:flex;gap:10px;align-items:center"><button class="tg" id="tg" aria-label="Toggle theme">◐</button><a class="btn p" href="#contact">Let’s talk</a></div>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+<div class="hg"><canvas id="wc" aria-hidden="true"></canvas><span class="mo tap">Tap to connect with me</span><a class="chip ig" href="https://instagram.com/brit_on.yg">Check out my <b>Instagram</b> ↗</a><span class="chip pn" id="pn">Work delivered in Nairobi, Kenya</span></div>
+<span class="av"><i></i>Available to start immediately</span>
+<h1 aria-label="Mobile &amp; Web Developer."><span class="ln"><span style="--i:0">Mobile</span></span> <span class="ln"><span style="--i:1">&amp;</span></span> <span class="ln"><span style="--i:2">Web</span></span> <span class="ln"><span class="a" style="--i:3">Developer.</span></span></h1>
+<p class="lead">I’m Briton, a React Native and full-stack engineer who builds fast, secure and easy-to-use apps for individuals and companies, on iPhone, Android and the web.</p>
+<div class="rl">Currently building <span class="t" id="rot">mobile apps</span><span class="cr">|</span></div>
+<div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn" href="#contact">Start a project</a></div>
+<div class="stats"><div><b>3+</b><span>Years of experience</span></div><div><b>4+</b><span>Major projects</span></div><div><b>Now</b><span>Available to start immediately</span></div></div>
+</div>
+
+<div class="mq"><div>iPhone Apps<span>✦</span>Android Apps<span>✦</span>Websites<span>✦</span>React Native<span>✦</span>Full-Stack<span>✦</span>TypeScript<span>✦</span>Next.js<span>✦</span>Node.js<span>✦</span>iPhone Apps<span>✦</span>Android Apps<span>✦</span>Websites<span>✦</span>React Native<span>✦</span>Full-Stack<span>✦</span>TypeScript<span>✦</span>Next.js<span>✦</span>Node.js<span>✦</span></div></div>
+
+<section id="about"><div class="w two rv">
+<div><div class="lab">(01) / About</div><h2>Code with care, shipped on time.</h2>
+<p>I’m Briton Kiptoo, a developer based in Nairobi, Kenya. I started with curiosity about how apps work and turned it into a career building them: mobile products people use daily and web platforms businesses rely on.</p>
+<p>I care about the details users feel but rarely notice: smooth navigation, quick load times and interfaces that make sense on the first tap. I work with individuals and companies, and I keep communication clear from the first call to launch day.</p>
+<a class="btn" href="#contact">Work with me</a></div>
+<div class="ph">Your photo goes here<br>(replace this block with an &lt;img&gt;)</div>
+</div></section>
+
+<section id="services"><div class="w rv">
+<div class="lab">(02) / What I do</div><h2>One engineer, every screen.</h2>
+<div class="sv">
+<div><small>01</small><h3>Mobile Apps</h3><p>iOS and Android apps with a single codebase and a native feel.</p><ul><li>React Native &amp; Expo</li><li>App Store &amp; Google Play release</li></ul></div>
+<div><small>02</small><h3>Web Development</h3><p>Landing pages, dashboards and full web apps that help you grow.</p><ul><li>React &amp; Next.js</li><li>Responsive and fast</li></ul></div>
+<div><small>03</small><h3>Full-Stack &amp; APIs</h3><p>Back ends, databases and integrations that power your product reliably.</p><ul><li>Node.js &amp; REST APIs</li><li>Auth, payments, real-time data</li></ul></div>
+<div><small>04</small><h3>Maintenance &amp; Upgrades</h3><p>Already have an app? I fix what’s slow or broken and add new features.</p><ul><li>Performance tuning</li><li>Ongoing updates after launch</li></ul></div>
+</div></div></section>
+
+<section id="work"><div class="w">
+<div class="lab rv">(03) / Selected work</div><h2 class="rv">Products in the wild.</h2>
+<div class="hc"><button id="pv" aria-label="Previous project">←</button><button id="nx" aria-label="Next project">→</button></div>
+<div class="hs" id="hs">
+<div class="pj rv"><div class="ph">Project 1 screenshot</div><div><div class="lab">01 / Mobile App</div><h3>Project One</h3><p>Replace this with a one-line summary and what problem it solved for users.</p><div class="tags"><span>React Native</span><span>TypeScript</span><span>Node.js</span></div><a class="btn" href="#contact">Read case study</a></div></div>
+<div class="pj rv"><div class="ph">Project 2 screenshot</div><div><div class="lab">02 / Web App</div><h3>Project Two</h3><p>Describe the product, your role and the result in two sentences.</p><div class="tags"><span>Next.js</span><span>Tailwind</span><span>PostgreSQL</span></div><a class="btn" href="#contact">Read case study</a></div></div>
+<div class="pj rv"><div class="ph">Project 3 screenshot</div><div><div class="lab">03 / Mobile &amp; Web</div><h3>Project Three</h3><p>Add the live link, store links and your key contribution here.</p><div class="tags"><span>Expo</span><span>Redux</span><span>Firebase</span></div><a class="btn" href="#contact">Read case study</a></div></div>
+<div class="pj rv nx"><div class="lab">04 / Next up</div><h3>Your project could be here.</h3><p>Have an idea for an app or website? Let’s build the next one together.</p><a class="btn p" href="#contact">Start a project</a></div>
+</div>
+</div></section>
+
+<section id="process"><div class="w rv">
+<div class="lab">(04) / Process</div><h2>A calm, focused build.</h2>
+<div class="pr"><div><b>01</b><h3>Discover</h3><p>We define goals, users and what success looks like.</p></div><div><b>02</b><h3>Design</h3><p>Clean, intuitive flows that feel right on every device.</p></div><div><b>03</b><h3>Build</h3><p>Reliable, scalable, production-ready code.</p></div><div><b>04</b><h3>Launch</h3><p>Testing, store release and support after go-live.</p></div></div>
+<div class="gw"><div><div class="lab">Tools</div><div class="dsp">Tools I <em class="serif">work with</em></div><p>A focused set of tools I use to ship fast, reliable products across mobile and web.</p><div class="mo" style="margin-top:20px">Drag the globe to spin it</div></div>
+<div class="gl" id="gl" role="img" aria-label="Rotating globe of tools: JavaScript, TypeScript, React, React Native, Expo, Next.js, Node.js, Express, Tailwind, MongoDB, PostgreSQL, Firebase and Git"></div></div>
+</div></section>
+
+<section><div class="w rv">
+<div class="lab">(05) / Questions</div><h2>Good to know.</h2>
+<details><summary>What exactly do you build?</summary><p>Apps for iPhone and Android, plus websites and web apps. One developer covers all of it, so your product looks and works the same everywhere.</p></details>
+<details><summary>Can you work with clients outside Kenya?</summary><p>Yes. I work remotely and keep hours that overlap with your timezone.</p></details>
+<details><summary>How long does a project take?</summary><p>It depends on scope. Before work starts you get a clear plan with stages and dates, and you see progress at each stage.</p></details>
+<details><summary>Will you publish my app to the stores?</summary><p>Yes. I handle the listings, review process and release, and can keep the app updated afterwards.</p></details>
+<details><summary>I already have an app. Can you improve it?</summary><p>Yes. I can take over an existing app or site, fix problems and add new features.</p></details>
+</div></section>
+
+<section id="docs"><div class="w rv">
+<div class="lab">(06) / Documents</div><h2>My files &amp; folders.</h2>
+<p style="color:var(--mut);max-width:560px">Everything a recruiter or client might need, organised in folders. Tap a folder to open it.</p>
+<div class="dg">
+<details class="fd" open><summary><span><b>01</b>CV &amp; Résumé<small>2 files</small></span></summary><div class="fl"><a href="#docs">Briton_Kiptoo_CV.pdf <i>PDF ↓</i></a><a href="#docs">One-page résumé.pdf <i>PDF ↓</i></a></div></details>
+<details class="fd"><summary><span><b>02</b>Certificates<small>Courses &amp; training</small></span></summary><div class="fl"><a href="#docs">React Native certificate <i>PDF ↓</i></a><a href="#docs">Full-stack certificate <i>PDF ↓</i></a></div></details>
+<details class="fd"><summary><span><b>03</b>Case Studies<small>Project write-ups</small></span></summary><div class="fl"><a href="#docs">Project One case study <i>PDF ↓</i></a><a href="#docs">Project Two case study <i>PDF ↓</i></a></div></details>
+<details class="fd"><summary><span><b>04</b>References &amp; Letters<small>Recommendations</small></span></summary><div class="fl"><a href="#docs">Reference letter <i>PDF ↓</i></a><a href="#docs">Employer recommendation <i>PDF ↓</i></a></div></details>
+</div></div></section>
+
+<section id="contact"><div class="w two rv">
+<div class="ct"><div class="lab">(07) / Contact</div><h2>Let’s build something great.</h2>
+<p style="color:var(--mut);margin-bottom:26px">Share your idea, timeline and goals. I’ll reply with a clear plan and next steps.</p>
+<small>Email</small><a class="big" href="mailto:britonkiptoo1@gmail.com">britonkiptoo1@gmail.com</a>
+<div class="bt"><a class="btn" href="https://wa.me/254711783120?text=Hi%20Briton%2C%20I%27d%20like%20to%20start%20a%20project.">WhatsApp ↗</a><a class="btn" href="mailto:britonkiptoo1@gmail.com?subject=Project%20Inquiry">Email me ↗</a></div>
+<div class="ri"><div><small>Response time</small><b>Under 24 hours</b></div><div><small>Based in</small><b>Nairobi, Kenya</b></div></div></div>
+<form id="f" class="cf"><div class="r2"><label>Full name<input id="n" placeholder="Your name" required autocomplete="name"></label><label>Email<input id="e" type="email" placeholder="Your email" required autocomplete="email"></label></div><label>Phone (optional)<input id="ph" type="tel" placeholder="Your phone number" autocomplete="tel"></label><label>Message<textarea id="m" rows="4" placeholder="Tell me about your project (or leave empty if your brief is complete)" required></textarea></label>
+<div class="bf"><div><b>Build a clear plan</b><small>Optional guided brief. It is attached to your message automatically.</small></div><button type="button" class="btn" id="bo2" aria-expanded="false" aria-controls="bp">Open</button></div>
+<div class="bp" id="bp"><div><div class="bpi"><label>What do you need?<select id="bt"><option>Mobile app</option><option>Website or web app</option><option>Mobile app and website</option><option>Improve an existing app</option></select></label><label>Budget<select id="bb"><option>Not sure yet</option><option>Under $1,000</option><option>$1,000 – $5,000</option><option>$5,000+</option></select></label><label>Timeline<select id="bl"><option>As soon as possible</option><option>1–2 months</option><option>3+ months</option></select></label></div></div></div>
+<div class="cf-ft"><small>Product strategy, clean UI, and reliable delivery.</small><button class="btn ac" type="submit">Send message ↗</button></div><small id="s" style="color:var(--mut);display:block;margin-top:12px"></small></form>
+</div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Briton Kiptoo. All rights reserved.</span>
+<nav><a href="https://github.com/BritonCodex">GitHub</a><a href="https://linkedin.com/in/briton-kiptoo-4b9ab4295">LinkedIn</a><a href="https://instagram.com/brit_on.yg">Instagram</a><a href="#top">Back to top ↑</a></nav></div><div class="gw2" aria-hidden="true">BRITON<span>CODEX</span></div></footer>
+<div class="st" id="st" role="dialog" aria-modal="true" aria-label="Appearance studio"><div class="sh"><span class="mo">Appearance studio</span><button class="btn" id="sc">Close</button></div>
+<div class="sg"><div><div class="dsp">Make it <em class="serif">yours.</em></div><p style="color:var(--mut);margin-top:22px;max-width:380px">Pick a background and a colour. The whole site updates instantly, and your choice is saved on this device.</p><p class="mo" id="sn" style="margin-top:18px"></p></div>
+<div><div class="mo">Step 1 / Background</div><div class="bg2"><button class="bo" data-m="dark"><div class="pv" style="background:#111"><div style="width:44px;height:5px;background:#eee;border-radius:3px"></div><div style="width:60px;height:8px;background:var(--acc);border-radius:4px;margin-top:8px"></div></div><b>Dark</b><br><small>Easy on the eyes at night.</small></button><button class="bo" data-m="light"><div class="pv" style="background:#ece9e2"><div style="width:44px;height:5px;background:#111;border-radius:3px"></div><div style="width:60px;height:8px;background:var(--acc);border-radius:4px;margin-top:8px"></div></div><b>Light</b><br><small>Best in bright rooms.</small></button></div>
+<div class="mo">Step 2 / Accent colour</div><div class="sw" id="sw"></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn ac" id="sk">Looks good</button><button class="btn" id="sr">Surprise me</button></div></div></div></div>
+
+<script>
+(function(){
+var ld=document.getElementById('ld'),ct=document.getElementById('ct'),n=0;
+var t=setInterval(function(){n+=Math.ceil(Math.random()*9);if(n>=100){n=100;clearInterval(t);setTimeout(function(){ld.classList.add('h');document.body.classList.add('go')},250)}ct.textContent=String(n).padStart(3,'0')},45);
+function clock(){try{document.getElementById('clk').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',minute:'2-digit'})}catch(e){}}
+clock();setInterval(clock,20000);
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.getElementById('tg').onclick=function(){var r=document.documentElement,dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark'};
+document.getElementById('f').onsubmit=function(ev){ev.preventDefault();
+var b='Name: '+n_.value+'\nEmail: '+e_.value+'\n\n'+m_.value;
+location.href='mailto:britonkiptoo1@gmail.com?subject='+encodeURIComponent('Project Inquiry')+'&body='+encodeURIComponent(b);
+document.getElementById('s').textContent='Opening your email app…'};
+var n_=document.getElementById('n'),e_=document.getElementById('e'),m_=document.getElementById('m');
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(rm)document.body.classList.add('go');
+var ph=['mobile apps','React Native products','full-stack platforms','fast, secure websites'],pi=0,ci=0,del=false,rot=document.getElementById('rot');
+function ty(){var w=ph[pi];if(rm){rot.textContent=w;return}ci+=del?-1:1;rot.textContent=w.slice(0,ci);var d=del?35:75;if(!del&&ci===w.length){del=true;d=1500}else if(del&&ci===0){del=false;pi=(pi+1)%ph.length;d=300}setTimeout(ty,d)}
+setTimeout(ty,2200);
+var ch='ABCDEFGHIJKLMNOPQRSTUVWXYZ#$%&*';
+function scr(el){var tx=el.textContent,i=0;var iv=setInterval(function(){el.textContent=tx.split('').map(function(c,k){return c===' '||k<i?c:ch[Math.floor(Math.random()*ch.length)]}).join('');i+=1.1;if(i>=tx.length){el.textContent=tx;clearInterval(iv)}},35)}
+if(!rm){var so=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){scr(x.target);so.unobserve(x.target)}})},{threshold:.6});document.querySelectorAll('h2').forEach(function(h){so.observe(h)})}
+var hs=document.getElementById('hs');
+function st(d){hs.scrollBy({left:d*(hs.firstElementChild.offsetWidth+20),behavior:'smooth'})}
+document.getElementById('pv').onclick=function(){st(-1)};document.getElementById('nx').onclick=function(){st(1)};
+var dn=false,sx=0,sl=0;
+hs.addEventListener('pointerdown',function(ev){if(ev.pointerType!=='mouse')return;dn=true;sx=ev.clientX;sl=hs.scrollLeft;hs.classList.add('dg2')});
+addEventListener('pointermove',function(ev){if(dn)hs.scrollLeft=sl-(ev.clientX-sx)});
+addEventListener('pointerup',function(){if(dn){dn=false;hs.classList.remove('dg2')}});
+var T=[['<rect width="24" height="24" rx="3" fill="#f7df1e"/><text x="22" y="22" font-size="12" font-weight="700" text-anchor="end" font-family="Arial">JS</text>','JavaScript'],['<rect width="24" height="24" rx="3" fill="#3178c6"/><text x="22" y="22" font-size="12" font-weight="700" text-anchor="end" fill="#fff" font-family="Arial">TS</text>','TypeScript'],['<g fill="none" stroke="#149eca" stroke-width="1.2"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="1.8" fill="#149eca"/>','React'],['<rect x="6" y="0.8" width="12" height="22.4" rx="2.4" fill="none" stroke="#333" stroke-width="1.2"/><g fill="none" stroke="#149eca" stroke-width="1"><ellipse cx="12" cy="12" rx="4.6" ry="1.8"/><ellipse cx="12" cy="12" rx="4.6" ry="1.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="4.6" ry="1.8" transform="rotate(120 12 12)"/></g><circle cx="12" cy="12" r="1" fill="#149eca"/>','React Native'],['<rect width="24" height="24" rx="12" fill="#000020"/><text x="12" y="15" font-size="7.5" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial">expo</text>','Expo'],['<circle cx="12" cy="12" r="11" fill="#000"/><path d="M8 17V7l8 10V7" stroke="#fff" fill="none" stroke-width="1.6"/>','Next.js'],['<path d="M12 1.5l9 5.2v10.6l-9 5.2-9-5.2V6.7z" fill="#3c873a"/><text x="12" y="15" font-size="8" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial">JS</text>','Node.js'],['<text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="700" fill="#222" font-family="Arial">ex</text>','Express'],['<path d="M12 6c-2.7 0-4.4 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.200 4.600 2.200 2.700 0 4.400-1.300 5-4-1 1.300-2.200 1.800-3.500 1.500-.8-.2-1.300-.7-1.900-1.300C15.600 7.200 14.500 6 12 6zM7 12c-2.700 0-4.400 1.300-5 4 1-1.300 2.200-1.800 3.500-1.500.8.200 1.300.7 1.900 1.300 1 1 2.100 2.200 4.600 2.200 2.700 0 4.400-1.300 5-4-1 1.300-2.200 1.800-3.500 1.500-.8-.2-1.300-.7-1.900-1.300C10.600 13.200 9.500 12 7 12z" fill="#38bdf8"/>','Tailwind'],['<path d="M12 1c2.500 4 5 7 5 11.500 0 3.500-2 6-4.500 7V23h-1v-3.500C9 18.500 7 16 7 12.500 7 8 10 5 12 1z" fill="#47a248"/>','MongoDB'],['<rect width="24" height="24" rx="5" fill="#336791"/><text x="12" y="16" font-size="11" font-weight="700" text-anchor="middle" fill="#fff" font-family="Arial">Pg</text>','PostgreSQL'],['<path d="M5 18L7 3l3 5.500L12 5l7 13-7 4z" fill="#ffa000"/><path d="M5 18l7 4 7-4-5.500-5z" fill="#f57c00"/>','Firebase'],['<path d="M12 1.500L22.500 12 12 22.500 1.500 12z" fill="#f05133"/><g stroke="#fff" stroke-width="1.600" fill="#fff"><path d="M8 8l8 8M12 12V7" fill="none"/><circle cx="8" cy="8" r="1.700"/><circle cx="12" cy="7" r="1.700"/><circle cx="16" cy="16" r="1.700"/></g>','Git']];
+var gl=document.getElementById('gl'),nds=T.map(function(t,i){var d=document.createElement('div');d.className='nd';d.innerHTML='<i style="background:#f4f3ef"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">'+t[0]+'</svg></i><span>'+t[1]+'</span>';gl.appendChild(d);var k=i+.5,p=Math.acos(1-2*k/T.length),h=Math.PI*(1+Math.sqrt(5))*k;return{d:d,x:Math.sin(p)*Math.cos(h),y:Math.cos(p),z:Math.sin(p)*Math.sin(h)}});
+var ay=0,ax=.35,vy=rm?0:.004,gd=false,lx=0,ly=0;
+function fr(){var W=gl.clientWidth,R=W*.4,c=W/2;if(!gd){ay+=vy;vy+=((rm?0:.004)-vy)*.02;ax+=(.35-ax)*.02}
+var sy=Math.sin(ay),cy=Math.cos(ay),sx=Math.sin(ax),cx=Math.cos(ax);
+nds.forEach(function(n){var x=n.x*cy+n.z*sy,z=-n.x*sy+n.z*cy,y=n.y*cx-z*sx,q=n.y*sx+z*cx,s=(q+1.7)/2.7;n.d.style.transform='translate('+(c+x*R).toFixed(1)+'px,'+(c+y*R).toFixed(1)+'px) translate(-50%,-50%) scale('+s.toFixed(3)+')';n.d.style.opacity=(.25+.75*(q+1)/2).toFixed(2);n.d.style.zIndex=Math.round((q+1)*50);n.d.classList.toggle('fr',q>.4)});
+requestAnimationFrame(fr)}fr();
+gl.addEventListener('pointerdown',function(ev){gd=true;lx=ev.clientX;ly=ev.clientY;gl.setPointerCapture(ev.pointerId);gl.style.cursor='grabbing'});
+gl.addEventListener('pointermove',function(ev){if(!gd)return;vy=(ev.clientX-lx)*.008;ay+=vy;ax=Math.max(-1.1,Math.min(1.1,ax+(ev.clientY-ly)*.006));lx=ev.clientX;ly=ev.clientY});
+gl.addEventListener('pointerup',function(){gd=false;gl.style.cursor='grab'});gl.addEventListener('pointercancel',function(){gd=false});
+var AC=[['Lime','#a3e635'],['Orange','#ff5a1f'],['Blue','#4f7cff'],['Green','#22d68b'],['Purple','#9b6bff'],['Pink','#ff4d8d'],['Amber','#f5b731'],['Red','#ff3b3b'],['Sky','#38bdf8'],['Teal','#1bc5b4'],['Magenta','#e040fb'],['Coral','#ff8a65']];
+var st=document.getElementById('st'),sw=document.getElementById('sw'),S={m:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light',a:1};
+AC.forEach(function(c,i){var b=document.createElement('button');b.style.background=c[1];b.setAttribute('aria-label',c[0]);b.onclick=function(){S.a=i;ap(true)};sw.appendChild(b)});
+document.querySelectorAll('.bo').forEach(function(b){b.onclick=function(){S.m=b.dataset.m;ap(true)}});
+function ui(){document.querySelectorAll('.bo').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===S.m)});[].forEach.call(sw.children,function(b,i){b.setAttribute('aria-pressed',i===S.a)});document.getElementById('sn').textContent='Now showing: '+S.m+' with '+AC[S.a][0]}
+function ap(save){var r=document.documentElement,c=AC[S.a][1],h=c.slice(1),l=parseInt(h.substr(0,2),16)*.299+parseInt(h.substr(2,2),16)*.587+parseInt(h.substr(4,2),16)*.114;r.dataset.theme=S.m;r.style.setProperty('--acc',c);r.style.setProperty('--on',l>150?'#08080a':'#fff');ui();if(save){try{localStorage.setItem('bc-theme',JSON.stringify(S))}catch(e){}}}
+try{var sv=JSON.parse(localStorage.getItem('bc-theme')||'null');if(sv&&(sv.m==='dark'||sv.m==='light')&&AC[sv.a]){S=sv;ap(false)}}catch(e){}
+ui();
+function op(){st.classList.add('o');document.body.style.overflow='hidden';document.getElementById('sc').focus()}
+function cl(){st.classList.remove('o');document.body.style.overflow=''}
+document.getElementById('tg').onclick=op;document.getElementById('sc').onclick=cl;document.getElementById('sk').onclick=cl;
+document.getElementById('sr').onclick=function(){S.m=Math.random()<.5?'dark':'light';S.a=Math.floor(Math.random()*AC.length);ap(true)};
+addEventListener('keydown',function(ev){if(ev.key==='Escape')cl()});
+var wc=document.getElementById('wc'),g2=wc.getContext('2d'),WP=[],NW=3600,LA=-1.29*Math.PI/180,LO=36.82*Math.PI/180;
+var MP=[[-168,66,-157,71,-125,70,-95,72,-82,69,-62,58,-56,52,-66,44,-70,41,-76,35,-81,31,-80,26,-83,29,-90,29,-97,27,-97,21,-91,19,-87,21,-88,16,-83,15,-83,10,-77,8,-80,7,-86,11,-92,14,-97,16,-105,20,-110,23,-112,29,-117,32,-121,35,-124,40,-124,48,-130,54,-140,60,-150,60,-158,57,-165,60],[-73,78,-60,82,-30,83,-20,76,-22,70,-42,60,-50,64,-56,70],[-77,8,-72,12,-62,10,-52,5,-50,0,-44,-2,-35,-6,-39,-14,-41,-22,-48,-26,-53,-34,-58,-38,-62,-40,-66,-46,-68,-52,-70,-55,-74,-50,-73,-40,-71,-30,-70,-18,-76,-14,-81,-5,-80,0,-77,4],[-9,37,-9,43,-2,44,-4,48,2,51,8,54,9,57,11,56,12,54,20,55,24,58,22,60,18,60,17,57,13,56,11,59,6,58,5,62,14,68,26,71,40,67,44,68,60,69,70,73,80,73,105,78,113,74,130,72,160,70,180,68,180,65,170,60,163,58,158,52,152,59,142,59,138,54,141,48,135,43,130,42,129,35,126,35,126,38,122,40,121,37,120,32,122,30,120,25,114,22,108,21,106,18,109,12,105,9,101,13,100,8,103,1,98,8,98,16,94,17,92,21,88,22,80,15,78,8,73,17,72,21,67,24,61,25,57,26,58,23,55,17,43,13,39,21,35,28,34,31,36,36,30,36,27,37,26,40,22,37,19,41,13,45,12,42,16,38,10,44,3,43,-1,37,-5,36],[-17,21,-10,30,-6,36,10,37,11,33,20,31,32,31,35,28,43,12,51,12,48,5,40,-3,40,-15,35,-25,32,-29,27,-34,19,-34,15,-27,12,-17,13,-6,9,4,-5,5,-13,8,-17,14],[44,-25,47,-25,50,-15,49,-12,44,-17],[114,-22,122,-18,130,-12,137,-12,142,-11,146,-19,153,-26,150,-37,141,-38,135,-35,130,-31,115,-34],[109,1,117,7,119,1,116,-4,110,-3],[95,5,98,4,104,-2,106,-6,101,-3],[130,31,135,34,140,36,142,41,141,45,138,38,132,34],[-5,50,1,51,0,54,-3,58,-6,56,-4,53]];
+function inP(lo,la){for(var a=0;a<MP.length;a++){var P=MP[a],c=false;for(var u=0,v=P.length-2;u<P.length;v=u,u+=2){if((P[u+1]>la)!==(P[v+1]>la)&&lo<(P[v]-P[u])*(la-P[u+1])/(P[v+1]-P[u+1])+P[u])c=!c}if(c)return true}return la<-72}
+for(var i=0;i<NW;i++){var k=i+.5,sl=1-2*k/NW,la=Math.asin(sl),lo=((137.5078*k)%360+540)%360-180,lr=lo*Math.PI/180,c2=Math.cos(la),isL=inP(lo,la*180/Math.PI);WP.push([c2*Math.sin(lr),-sl,c2*Math.cos(lr),isL?1.6:.5,isL?1:.35])}
+var PX=Math.cos(LA)*Math.sin(LO),PY=-Math.sin(LA),PZ=Math.cos(LA)*Math.cos(LO),pn=document.getElementById('pn'),fg='#888',ac='#ff6a2b',fc=0;
+function wf(t){var W=wc.clientWidth,dp=Math.min(devicePixelRatio||1,2);if(!W){requestAnimationFrame(wf);return}
+if(wc.width!==Math.round(W*dp)){wc.width=wc.height=Math.round(W*dp)}
+if(fc++%45===0){var cs=getComputedStyle(document.documentElement);fg=cs.getPropertyValue('--fg').trim()||fg;ac=cs.getPropertyValue('--acc').trim()||ac}
+var ay=-LO+(rm?0:t*.00022),ax=.28,sy=Math.sin(ay),cy=Math.cos(ay),sx=Math.sin(ax),cx=Math.cos(ax),c=wc.width/2,R=c*.94;
+g2.clearRect(0,0,wc.width,wc.height);g2.fillStyle=fg;
+for(var j=0;j<NW;j++){var q=WP[j],x1=q[0]*cy+q[2]*sy,z1=-q[0]*sy+q[2]*cy,y1=q[1]*cx-z1*sx,z2=q[1]*sx+z1*cx;if(z2<0)continue;g2.globalAlpha=(.2+.8*z2)*q[4];g2.beginPath();g2.arc(c+x1*R,c+y1*R,q[3]*dp*(.6+z2),0,6.283);g2.fill()}
+var px=PX*cy+PZ*sy,pz1=-PX*sy+PZ*cy,py=PY*cx-pz1*sx,pz=PY*sx+pz1*cx,X=c+px*R,Y=c+py*R;g2.globalAlpha=1;
+if(pz>0){var gr=g2.createRadialGradient(X,Y,0,X,Y,22*dp);gr.addColorStop(0,ac);gr.addColorStop(1,'transparent');g2.fillStyle=gr;g2.beginPath();g2.arc(X,Y,22*dp,0,6.283);g2.fill();g2.fillStyle=ac;g2.beginPath();g2.arc(X,Y,6*dp,0,6.283);g2.fill()}
+pn.style.left=(X/dp)+'px';pn.style.top=(Y/dp)+'px';pn.style.opacity=pz>.35?1:0;requestAnimationFrame(wf)}
+requestAnimationFrame(wf);
+var bp=document.getElementById('bp'),bo2=document.getElementById('bo2');
+bo2.onclick=function(){var o=!bp.classList.contains('o');bp.classList.toggle('o',o);bo2.textContent=o?'Close':'Open';bo2.setAttribute('aria-expanded',o);m_.required=!o};
+document.getElementById('f').onsubmit=function(ev){ev.preventDefault();var b='Name: '+n_.value+'\nEmail: '+e_.value+'\nPhone: '+(document.getElementById('ph').value||'-')+'\n\n'+m_.value;
+if(bp.classList.contains('o'))b+='\n\n--- Project brief ---\nNeed: '+document.getElementById('bt').value+'\nBudget: '+document.getElementById('bb').value+'\nTimeline: '+document.getElementById('bl').value;
+location.href='mailto:britonkiptoo1@gmail.com?subject='+encodeURIComponent('Project Inquiry')+'&body='+encodeURIComponent(b);document.getElementById('s').textContent='Opening your email app…'};
+function tgl(d,el){if(d.an)return;var open=d.open;if(!open)d.open=true;if(rm){if(open)d.open=false;return}
+var cs=getComputedStyle(el),full={height:el.offsetHeight+'px',marginTop:cs.marginTop,paddingTop:cs.paddingTop,paddingBottom:cs.paddingBottom,opacity:1},zero={height:'0px',marginTop:'0px',paddingTop:'0px',paddingBottom:'0px',opacity:0};
+if(open)d.classList.add('cl');el.style.overflow='hidden';d.an=true;
+var a=el.animate(open?[full,zero]:[zero,full],{duration:400,easing:'cubic-bezier(.2,.7,.2,1)',fill:'forwards'});
+a.onfinish=function(){d.an=false;el.style.overflow='';d.classList.remove('cl');if(open)d.open=false;a.cancel()}}
+document.querySelectorAll('details').forEach(function(d){var s=d.querySelector('summary'),el=d.querySelector('p,.fl');if(!s||!el)return;s.addEventListener('click',function(ev){ev.preventDefault();tgl(d,el)})});
+var SS=[].slice.call(document.querySelectorAll('main>section'));
+function sk(){SS.forEach(function(s){s.style.top=Math.min(0,innerHeight-s.offsetHeight)+'px'})}
+sk();addEventListener('resize',sk);addEventListener('load',sk);
+if(window.ResizeObserver){var ro=new ResizeObserver(sk);SS.forEach(function(s){ro.observe(s)})}
+})();
+</script>
+</body>
+</html>
