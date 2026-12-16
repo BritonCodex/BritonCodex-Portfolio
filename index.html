@@ -242,6 +242,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 <script>
 (function(){
+/* ===== YOUR DOCUMENTS: edit this list =====
+   Put the files in the "files" folder next to index.html, then list them here.
+   Format: ['Name shown on the page', 'files/your-file.pdf'] */
+var DOCS=[
+{n:'CV &amp; Résumé',s:'Latest version',f:[['Briton Kiptoo Resume_Eng','files/resume_english.pdf'],['Briton Kiptoo Resume_Eng','files/resume_kiswahili.pdf']]},
+{n:'Certificates',s:'Courses &amp; training',f:[['React Native certificate','files/certificates/react-native.pdf'],['Full-stack certificate','files/certificates/full-stack.pdf']]},
+{n:'Case Studies',s:'Project write-ups',f:[['Re-Wire App Case Study','files/case-studies/rewire_case_study.pdf']]},
+{n:'School Documents',s:'Education records',f:[['Resume_Eng','files/school/resume_english.pdf'],['Resume_Kiswahili','files/school/resume_kiswahili.pdf'],['Innovation English Abstract','files/school/innovation_english_abstract.pdf'], ['Innovation Kiswahili Abstract','files/school/innovation_swahili_abstract.pdf'], ['Photographic Essay','files/school/photographic_essay.pdf'], ['Autobiography','files/school/autobiography.pdf']]},
+{n:'References &amp; Letters',s:'Recommendations',f:[['Reference letter','files/references/reference-letter.pdf']]}
+];
+(function(){var dg=document.querySelector('.dg');if(!dg)return;dg.innerHTML=DOCS.map(function(g,i){var n=g.f.length;return '<details class="fd"'+(i?'':' open')+'><summary><span><b>0'+(i+1)+'</b>'+g.n+'<small>'+n+(n===1?' file':' files')+' · '+g.s+'</small></span></summary><div class="fl">'+(n?g.f.map(function(f){var x=(f[1].split('.').pop()||'').toUpperCase();return '<a href="'+f[1]+'" target="_blank" rel="noopener">'+f[0]+' <i>'+x+' ↗</i></a>'}).join(''):'<a href="#docs">No files yet</a>')+'</div></details>'}).join('')})();
 var ld=document.getElementById('ld'),ct=document.getElementById('ct'),n=0;
 var t=setInterval(function(){n+=Math.ceil(Math.random()*9);if(n>=100){n=100;clearInterval(t);setTimeout(function(){ld.classList.add('h');document.body.classList.add('go')},250)}ct.textContent=String(n).padStart(3,'0')},45);
 function clock(){try{document.getElementById('clk').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Africa/Nairobi',hour:'2-digit',minute:'2-digit'})}catch(e){}}
